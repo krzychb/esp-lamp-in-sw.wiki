@@ -39,6 +39,7 @@ The key components of this project are as follows:
 	* software - [openHAB](http://www.openhab.org/)
 * MQTT Broker - [Mosquitto](http://mosquitto.org/)
 * Tablet - Apple iOS or Android mobile device
+* 5V DC power supply for ESP8266-EVB board
 * Enclosure - [CP-Z-80/J](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/bom/Enclosure-CP-Z-80.pdf) by COMBIPLAST
 
 
