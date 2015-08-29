@@ -18,12 +18,11 @@ A lamp that implements touch and dim functionality is a good target for a home a
 When diming the light we need to feedback current light intensity to our light controller and vary duration how long the relay is energized. Implementation of such simple closed loop control makes this project even more stimulating.
 
 ##Let us do it!
-To provide remote lamp touch and dim control I have proposed the following set up:
+Solution I have developed is presented on picture below. Without remote control the lamp is operated by a conventional wall push button.
 ![alt Overview schematics](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/overview_schematics.png
 )
-Operation of this system will be follows:
-* So far the lamp is operated by a conventional wall push button
-* Remote operation will be done by a relay hooked up in parallel with the push button
+Remote touch and dim control will be done as follows:
+* Lamp control will be done by a relay hooked up in parallel with the push button
 * Relay will be operated by ESP8266 micro controller
 * Micro controller will read the light sensor to dim the light to required level
 * Commands to the micro controller will be issued from a mobile device (tablet or a smartphone)
