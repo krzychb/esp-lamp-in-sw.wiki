@@ -1,6 +1,6 @@
 ##Overview
 
-I have several touch and dim lamps at home and decided to hook them up to my home automation system to be able to control them remotely. The following section describes details of this implementation.
+I have several touch and dim lamps at home and decided to hook them up to my home automation system to be able to control them remotely. The following section describes details of this implementation. If you prefer watching how I did it, then please see [Hacking the Square](https://youtu.be/OhAHjVcAv_0) video on YouTube.
 
 ##Touch and Dim
 
