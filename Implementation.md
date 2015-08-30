@@ -6,7 +6,10 @@ I have several touch and dim lamps at home and decided to hook them up to my hom
 
 Touch and dim is a simple mains switching dimmable control. Using a push button, the light source can be switched on and off as well as dimming the load up and down. A simple short press on the push button toggles the light source on and off. A long press toggles between fading the light source up and down.
 
-##What Makes it Stimulating
+ 
+If the above description looks unclear please try a [Single Button Control](https://youtu.be/OhAHjVcAv_0?t=40s) demo on YouTube.
+
+##What Makes it Stimulating?
 
 A lamp that implements touch and dim functionality is a good target for a home automation project. All control may be done with a single relay that is easy to provide. What makes it interesting is implementation of described above sequence of touch and dim operation to:
 
@@ -31,6 +34,9 @@ Remote touch and dim control will be done as follows:
 * Commands to the micro controller will be issued from a mobile device (tablet or a smartphone)
 * Existing home automation sever and standard MQTT protocol for communication will be used
 
+[Step by step description of this remote control](https://youtu.be/OhAHjVcAv_0?t=1m33s) is also posted on YouTube.
+ 
+
 ##Bill of Materials
 The key components of this project are as follows:
 * The Lamp - [Square](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/bom/Square-Catalogue.pdf) by [TreCiLuce](http://www.treciluce.com/)
@@ -44,6 +50,7 @@ The key components of this project are as follows:
 * 5V DC power supply for ESP8266-EVB board
 * Enclosure - [CP-Z-80/J](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/bom/Enclosure-CP-Z-80.pdf) by COMBIPLAST
 
+Optionally please see [H/W & S/W Details](https://youtu.be/OhAHjVcAv_0?t=2m53s) on YouTube.
 
 ##User Interface
 
@@ -60,3 +67,5 @@ The user interface itself is provided in a free application for Apple iOS and An
 Pictures below shows the same UI displayed on an Apple iPad and on Samsung Galaxy smart phone.
 ![openHAB UI on Apple iPad](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/openHAB-screen-ipad.jpg)
 ![openHAB UI on Android Samsung Galaxy](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/openHAB-screen-android.PNG)
+
+Please see [the UI in action](https://youtu.be/OhAHjVcAv_0?t=12m10s) on YouTube.
