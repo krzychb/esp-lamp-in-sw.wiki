@@ -39,7 +39,7 @@ Remote touch and dim control will be done as follows:
 
 ##Bill of Materials
 The key components of this project are as follows:
-* The Lamp - [Square](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/bom/Square-Catalogue.pdf) by [TreCiLuce](http://www.treciluce.com/)
+* The Lamp - [Square](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/bom/Square-Catalogue.pdf) by [Tre Ci Luce](http://www.treciluce.com/)
 * Micro controller with relay - [ESP8266-EVB](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/bom/ESP8266-EVB.png) by [Olimex](https://www.olimex.com/)
 * Light sensor - [LDR07](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/bom/LDR07-Photoresistor.pdf) by unknown manufacturer
 * Home Automation Server 
