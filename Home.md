@@ -34,7 +34,7 @@ Operation of this application has been verified with the following ballasts:
 
 | [Philips HF-REGULATOR Touch and Dim HF-R T 236 220-240](http://www.lighting.philips.com/pwc_li/in_en/assets/docs/products/DALI%20Dimmable%20Ballast.pdf) | [OSRAM QUICKTRONIC - INTELLIGENT QTi DALI 2x28/54 DIM](https://www.osram.com/media/resource/hires/335428/data-sheet-for-product-families-osram-qti-dali...dim.pdf) |
 | ---- | ---- |
-| ![Ballast Philips](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/bom/Ballast-Philips-Type.jpg) | ![Ballast Osram](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/bom/Ballast-Osram-Type.jpg) |
+| [![Ballast Philips](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/bom/Ballast-Philips-Type.jpg)](http://www.lighting.philips.com/pwc_li/in_en/assets/docs/products/DALI%20Dimmable%20Ballast.pdf) | [![Ballast Osram](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/bom/Ballast-Osram-Type.jpg)](https://www.osram.com/media/resource/hires/335428/data-sheet-for-product-families-osram-qti-dali...dim.pdf) |
 
 
 ##Implementation
