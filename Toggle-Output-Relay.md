@@ -1,5 +1,9 @@
 ##Functionality
-Toggle relay output on for the specific period *TOGGLE_ON_DURATION* defined in [lightsw.h](https://github.com/krzychb/esp_lamp_in_sw/blob/master/lightsw/include/lightsw.h). Expected result of calling this function will be turning the light on or off. 
+Toggle relay output on for the specific period *TOGGLE_ON_DURATION* in ms and defined in [lightsw.h](https://github.com/krzychb/esp_lamp_in_sw/blob/master/lightsw/include/lightsw.h).
+```c
+#define TOGGLE_ON_DURATION 100000
+```
+Expected result of calling this function will be turning the light on or off. 
 
 ##Usage
 ```c
