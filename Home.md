@@ -1,7 +1,7 @@
 ##Introduction
 
 esp_lamp_in_sw is a s/w application to control electronic dimmable ballasts for fluorescent light tubes. It is developed to operate on ESP8266 microcontroller. Communication with esp_lamp_in_sw is established using [MQTT](http://mqtt.org/) protocol.
-
+![•OSRAM QUICKTRONIC - INTELLIGENT QTi DALI 2x28/54 DIM](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/bom/OSRAM-QUICKTRONIC-INTELLIGENT-QTi-DALI-2x28-54-DIM.jpg)
 ##Features
 
 * Switch the lamp on / off
