@@ -17,4 +17,4 @@ Function execution result may be checked in internal variable _operationStatus_.
 ```
 ##State Machine Sequence
 
-![State machine sequence of toggling the output relay on](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20Sequence%20Toggle%20On.png)
+![State Machine Sequence - Toggle Output Relay](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20Sequence%20Toggle%20On.png)
