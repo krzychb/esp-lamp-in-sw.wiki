@@ -9,7 +9,7 @@ Power the lamp on or off by toggling the output relay. The relay will not be tog
 //
 void ICACHE_FLASH_ATTR LightSW_Power(LightSW *lamp, bool state);
 ```
-For detailed code please refer [lightsw.c](https://github.com/krzychb/esp_lamp_in_sw/blob/master/lightsw/lightsw.c).
+To see exact code please refer to [lightsw.c](https://github.com/krzychb/esp_lamp_in_sw/blob/master/lightsw/lightsw.c).
 
 Function execution result may be checked in internal variable _operationStatus_. One of the following statuses may be returned:
 ```c
