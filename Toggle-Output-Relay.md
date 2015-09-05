@@ -8,7 +8,7 @@ Toggle relay output on for the specific period *TOGGLE_ON_DURATION* defined in [
 //
 void ICACHE_FLASH_ATTR LightSW_ToggleSwitch(LightSW *lamp);
 ```
-To see exact code please check [lightsw.c](lightsw/lightsw.c).
+To see exact code please refer [lightsw.c](lightsw/lightsw.c).
 
 ##State Machine Sequence
 
