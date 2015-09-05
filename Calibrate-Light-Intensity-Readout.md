@@ -1,5 +1,15 @@
 ##Functionality
-Execute calibration procedure to establish and store minimum and maximum light intensity values. Calibration is done by ramping light intensity to minimum and maximum. To execute calibration the lamp must be first put on. Calibration values are preserved in flash memory.
+Execute calibration procedure to establish and store minimum and maximum light intensity values. 
+Calibration is done by ramping light intensity to minimum and maximum. To execute calibration the lamp must be first put on. 
+
+Calibration values are preserved in flash memory.
+
+Until calibration is performed the following default values are assumed according to definition in [lightsw.h](https://github.com/krzychb/esp_lamp_in_sw/blob/master/lightsw/include/lightsw.h). 
+```c
+#define MIN_INTENSITY 300
+#define MAX_INTENSITY 1010
+```
+
 
 ##Usage
 ```c
