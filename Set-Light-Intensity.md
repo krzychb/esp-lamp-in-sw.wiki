@@ -21,3 +21,17 @@ Function execution result may be checked in internal variable _operationStatus_.
 ```
 ##State Machine Sequence
 ![State Machine Sequence - Set Light Intensity](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20Sequence%20Set%20Intensity.png)
+
+##Waveform Examples
+
+###Switch Lamp On and Set Light Intensity
+![W4 - Switch Lamp On and Set Light Intensity](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20W4%20Set%20Intensity%20from%20Off.PNG)
+
+###Set Light Intensity When Lamp is Already On
+![W5 - Set Light Intensity When Lamp is Already On](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20W5%20Set%20Intensity%20when%20On.PNG)
+
+###Set Light Intensity with Altering Change Direction
+![W6 - Set Light Intensity with Altering Change Direction](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20W6%20Set%20Intensity%20Altering.PNG)
+
+###Set Light Intensity with Altering Change Direction - Another Example
+![W7 - Set Light Intensity with Altering Change Direction - Another Example](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20W7%20Set%20Intensity%20Altering%20Another.PNG)
