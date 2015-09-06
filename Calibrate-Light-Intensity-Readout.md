@@ -28,3 +28,12 @@ Function execution result may be checked in internal variable _operationStatus_.
 
 ##State Machine Sequences
 ![State Machine Sequence - Calibrate](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20Sequence%20Calibrate.png)
+
+##Waveform Examples
+
+### Calibration Sequence
+![W8 - Calibration Sequence](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20W8%20Calibration.PNG)
+
+### Calibration Sequence - Another Example
+![W9 - Calibration Sequence - Another Example](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20W9%20Calibration%20Another.PNG)
+
