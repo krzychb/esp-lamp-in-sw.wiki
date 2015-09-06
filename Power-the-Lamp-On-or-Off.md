@@ -29,3 +29,14 @@ Function execution result may be checked in internal variable _operationStatus_.
 ### Power Off
 ![State Machine Sequence - Power Off](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20Sequence%20Power%20Off.png)
 
+##Waveform Examples
+
+### Power On
+![W1 - Switch Lamp On](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20W1%20Switch%20On.PNG)
+
+### Power Off when Light Intensity is at Maximum
+![W2 - Switch Lamp Off from Maximum Intensity](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20W2%20Switch%20Off%20Max.PNG)
+
+### Power Off when Light Intensity is at Minimum
+![W3 - Switch Lamp Off from Minimum Intensity](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20W3%20Switch%20Off%20Min.PNG)
+
