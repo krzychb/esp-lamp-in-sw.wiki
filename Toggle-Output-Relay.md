@@ -19,6 +19,10 @@ Function execution result may be checked in internal variable _operationStatus_.
 #define OPERATION_STATUS__SUCCESFULL 0x80   // last operation completed successfully
 #define OPERATION_STATUS__TIMEOUT 0xC0      // sequence timeout
 ```
-##State Machine Sequence
 
+##State Machine Sequence
 ![State Machine Sequence - Toggle Output Relay](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20Sequence%20Toggle%20On.png)
+
+##Waveform Example
+![W1 - Switch Lamp On](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/sequences/LightSW%20W1%20Switch%20On.PNG)
+
