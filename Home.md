@@ -42,4 +42,4 @@ This application has been [implemented](https://github.com/krzychb/esp_lamp_in_s
 
  
 Picture below shows upper part of one of Square lamps with controller installed on top during s/w development and testing.
-![Square with controller on test bench](https://github.com/krzychb/esp_lamp_in_sw/blob/master/documents/LIGHTSW-Testing.jpg)
+![Square with controller on test bench](https://github.com/krzychb/esp-lamp-in-sw/blob/master/documents/LightSW-Testing.jpg)
